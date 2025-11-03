@@ -11,6 +11,11 @@ body {
     box-sizing: border-box;
 }
 
+/* Ensure consistent sizing across elements */
+*, *::before, *::after {
+    box-sizing: inherit;
+}
+
 .quiz-container {
     background: #ffffff;
     border-radius: 12px;
@@ -134,4 +139,63 @@ h1 {
 
 #restart-btn:hover {
     background-color: #218838;
+}
+
+/* Responsive adjustments for mobile */
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    .quiz-container {
+        padding: 16px;
+        border-radius: 10px;
+    }
+
+    h1 {
+        font-size: 1.25rem;
+        margin-bottom: 18px;
+    }
+
+    #question-header {
+        font-size: 1em;
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+
+    #question-text {
+        font-size: 1.1em;
+        margin-bottom: 18px;
+        min-height: 0;
+    }
+
+    .option-btn {
+        padding: 12px;
+        font-size: 1em;
+    }
+
+    #next-btn {
+        padding: 14px;
+        font-size: 1.05em;
+        margin-top: 18px;
+    }
+
+    #result-container h2 {
+        font-size: 1.6em;
+    }
+
+    #result-container p {
+        font-size: 1.1em;
+        margin-bottom: 18px;
+    }
+}
+
+@media (max-width: 360px) {
+    h1 {
+        font-size: 1.1rem;
+    }
+
+    #question-text {
+        font-size: 1em;
+    }
 }
